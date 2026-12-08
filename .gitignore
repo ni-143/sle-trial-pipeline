@@ -1,0 +1,9 @@
+faers_ascii_*.zip
+*.zip
+faers_extracted/
+output/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
